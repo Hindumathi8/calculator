@@ -1,0 +1,65 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+body{
+    width:100%;
+    height:100vh;
+    background: linear-gradient(120deg,#2c146ad2,#8f0c54);
+    display: flex;
+    align-items:center;
+    justify-content:center;
+}
+.container{
+    width:250px;
+    height:300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:white;
+    
+}
+.container .screen{
+    width:250px;
+    overflow: hidden;
+    padding:30px;
+    border:2px solid black;
+    background-color:#fdfcff;
+    border-radius:0px;
+
+    display: flex;
+    align-items: end;
+    justify-content: end;
+
+}
+.container .container-buttons{
+    width:250px;
+    height:300px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(120deg,#2c146ad2,#8f0c54);
+    color:White;
+    gap:0.9em;
+}
+.container .container-buttons button{
+    width:45px;
+    height:24px;
+    display: flex;
+    padding:14px;
+    font-size: 16px;;
+    align-items: center;
+    border:2px solid rgb(250, 248, 248);
+    background-color: white;
+    border-radius: 50%;
+    justify-content: center;
+ 
+}
+.container .container-buttons button:active{
+    scale:0.9;
+}
